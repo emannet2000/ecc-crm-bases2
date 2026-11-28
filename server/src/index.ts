@@ -1,0 +1,10 @@
+import { startWorkers } from './workers.js';
+import 'dotenv/config';
+import { Crm } from './crm.js';
+import { createApp } from './app.js';
+process.umask(0o077);
+const crm=new Crm(process.env.DB_PATH??'../data/ecc.sqlite',{processingUrl:process.env.PROCESSING_URL??'http://127.0.0.1:8090',intakeKey:process.env.INTAKE_API_KEY,intakeBranch:process.env.INTAKE_BRANCH,adminEmail:process.env.ADMIN_EMAIL,adminPassword:process.env.ADMIN_PASSWORD,zone:process.env.AGENCY_TIME_ZONE,publicUrl:process.env.PUBLIC_URL??'http://localhost:5173',fileDir:process.env.DOCUMENT_DIR??'../data/documents',mailEnabled:process.env.MAIL_ENABLED==='true',remindersEnabled:process.env.REMINDERS_ENABLED!=='false',mailFrom:process.env.MAIL_FROM??'noreply@ecc.local',smtpHost:process.env.SMTP_HOST,smtpPort:process.env.SMTP_PORT,smtpUser:process.env.SMTP_USER,smtpPassword:process.env.SMTP_PASSWORD,smtpStarttls:process.env.SMTP_STARTTLS==='true',secureCookie:process.env.SECURE_COOKIE==='true'});
+crm.bootstrap();
+const stopWorkers=startWorkers(crm);
+const server=createApp(crm).listen(Number(process.env.PORT??8080),process.env.HOST??'127.0.0.1',()=>console.log('ECC TypeScript API listening on port '+(process.env.PORT??8080)));
+for(const signal of ['SIGTERM','SIGINT'])process.on(signal,()=>{stopWorkers();server.close(()=>{crm.close();process.exit(0);});});

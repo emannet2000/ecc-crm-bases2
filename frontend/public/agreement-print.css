@@ -1,0 +1,2 @@
+body{font-family:Arial,sans-serif;color:#253a33;line-height:1.7;margin:35px}main{max-width:850px;margin:auto}h1{font-size:24px}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}img{max-width:300px;max-height:130px}code{overflow-wrap:anywhere;font-size:11px}p{font-size:12px}@media print{body{margin:0}main{max-width:none}@page{size:A4;margin:20mm}}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:13px}th,td{padding:10px;text-align:left;border:1px solid #ddd}section{border-top:1px solid #ddd;padding-top:12px;break-inside:avoid}

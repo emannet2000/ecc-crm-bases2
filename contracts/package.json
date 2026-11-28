@@ -1,0 +1,1 @@
+{"name":"@ecc/contracts","private":true,"type":"module","exports":{".":{"types":"./dist/index.d.ts","default":"./dist/index.js"}},"scripts":{"build":"tsc"},"devDependencies":{"typescript":"~5.9.3","@types/node":"^24.10.1"}}

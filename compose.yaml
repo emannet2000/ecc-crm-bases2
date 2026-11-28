@@ -1,0 +1,50 @@
+services:
+  crm:
+    build:
+      context: .
+      target: crm
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8088}:8080"
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+      PORT: 8080
+      DB_PATH: /data/ecc.sqlite
+      DOCUMENT_DIR: /data/documents
+      PROCESSING_URL: http://processing:8090
+    volumes:
+      - crm-data:/data
+    restart: unless-stopped
+    init: true
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8080/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+  processing:
+    build:
+      context: .
+      target: processing
+    ports:
+      - "127.0.0.1:${PROCESSING_PORT:-8090}:8090"
+    environment:
+      HOST: 0.0.0.0
+      PROCESSING_PORT: 8090
+      PROCESSING_DB_PATH: /data/processing.sqlite
+      CRM_API_URL: http://crm:8080
+      INTAKE_API_KEY: ${INTAKE_API_KEY:?Set INTAKE_API_KEY}
+      PROCESSING_ADMIN_KEY: ${PROCESSING_ADMIN_KEY:?Set PROCESSING_ADMIN_KEY}
+    volumes:
+      - processing-data:/data
+    restart: unless-stopped
+    init: true
+  intake:
+    build:
+      context: .
+      target: intake
+    ports:
+      - "127.0.0.1:${INTAKE_PORT:-3000}:80"
+    restart: unless-stopped
+volumes:
+  crm-data:
+  processing-data:

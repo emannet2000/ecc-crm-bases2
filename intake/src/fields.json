@@ -1,0 +1,307 @@
+[
+  {
+    "name": "First Name",
+    "type": "text",
+    "required": true
+  },
+  {
+    "name": "Last Name",
+    "type": "text",
+    "required": true
+  },
+  {
+    "name": "Age",
+    "type": "number",
+    "required": true
+  },
+  {
+    "name": "Gender",
+    "type": "text",
+    "required": true,
+    "options": [
+      "Male",
+      "Female"
+    ]
+  },
+  {
+    "name": "Email Address",
+    "type": "email",
+    "required": true
+  },
+  {
+    "name": "Phone Number",
+    "type": "tel",
+    "required": true
+  },
+  {
+    "name": "Nationality",
+    "type": "text",
+    "required": true
+  },
+  {
+    "name": "Passport Number",
+    "type": "text",
+    "required": true
+  },
+  {
+    "name": "City",
+    "type": "text",
+    "required": true
+  },
+  {
+    "name": "State / Province",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Zip / Postal Code",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Country",
+    "type": "text",
+    "required": true
+  },
+  {
+    "name": "Latest Education - Degree",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Latest Education - Field of Study",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Latest Education - University or College Name",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Latest Education - Location",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Latest Education - Graduation Date",
+    "type": "date",
+    "required": false
+  },
+  {
+    "name": "Latest Education - Relevant Coursework",
+    "type": "textarea",
+    "required": false
+  },
+  {
+    "name": "Study Pathway - Planned Country of Study",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Study Pathway - Planned Course to Study",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Study Pathway - Planned Year to Study",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Training - Name",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Training - Field of Study",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Training - Organization Name",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Training - Location",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Training - Graduation Date",
+    "type": "date",
+    "required": false
+  },
+  {
+    "name": "Training - Issued Date",
+    "type": "date",
+    "required": false
+  },
+  {
+    "name": "Training - Expiration Date",
+    "type": "date",
+    "required": false
+  },
+  {
+    "name": "Present Work - Job Title",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Present Work - Company Name",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Present Work - Location",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Present Work - Start Date",
+    "type": "date",
+    "required": false
+  },
+  {
+    "name": "Present Work - End Date or Present",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Present Work - Responsibilities or Achievements",
+    "type": "textarea",
+    "required": false
+  },
+  {
+    "name": "Previous Work - Job Title",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Previous Work - Company Name",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Previous Work - Location",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Previous Work - Start Date",
+    "type": "date",
+    "required": false
+  },
+  {
+    "name": "Previous Work - End Date or Present",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Previous Work - Responsibilities or Achievements",
+    "type": "textarea",
+    "required": false
+  },
+  {
+    "name": "Technical Skills",
+    "type": "textarea",
+    "required": false
+  },
+  {
+    "name": "Soft Skills",
+    "type": "textarea",
+    "required": false
+  },
+  {
+    "name": "Languages",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Language Test Taken",
+    "type": "text",
+    "required": false,
+    "options": []
+  },
+  {
+    "name": "Other Language Test Name",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Language Test Band Score",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Volunteer - Role",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Volunteer - Organization Name",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Volunteer - Location",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Volunteer - Start Date",
+    "type": "date",
+    "required": false
+  },
+  {
+    "name": "Volunteer - End Date or Present",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Volunteer - Responsibilities or Achievements",
+    "type": "textarea",
+    "required": false
+  },
+  {
+    "name": "Reference - Full Name",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Reference - Relationship",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Reference - Company Name",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Reference - Phone Number",
+    "type": "tel",
+    "required": false
+  },
+  {
+    "name": "Reference - Email Address",
+    "type": "email",
+    "required": false
+  },
+  {
+    "name": "Date",
+    "type": "date",
+    "required": true
+  },
+  {
+    "name": "AGP Reference",
+    "type": "text",
+    "required": false
+  },
+  {
+    "name": "Declaration Confirmed",
+    "type": "checkbox",
+    "required": true
+  }
+]

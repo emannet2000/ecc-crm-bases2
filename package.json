@@ -1,0 +1,27 @@
+{
+  "name": "ecc-crm",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "contracts",
+    "server",
+    "processing",
+    "frontend",
+    "intake"
+  ],
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "npm run build -w contracts && concurrently -k \"npm run dev -w server\" \"npm run dev -w processing\" \"npm run dev -w frontend\" \"npm run dev -w intake\"",
+    "build": "npm run build -w contracts && npm run build -w server && npm run build -w processing && npm run build -w frontend && npm run build -w intake",
+    "start": "node --env-file-if-exists=.env scripts/start.mjs",
+    "test": "npm test -w server && npm test -w processing",
+    "check": "npm run build && npm test",
+    "start:processing": "npm start -w processing",
+    "start:crm": "npm start -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

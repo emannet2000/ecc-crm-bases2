@@ -1,0 +1,26 @@
+{
+  "name": "ecc-crm-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test:ui": "node ../tests/ui.cjs",
+    "test:live": "node ../tests/live-ui.cjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "lucide-react": "1.64.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3",
+    "vite": "8.3.5",
+    "@vitejs/plugin-react": "6.1.2",
+    "@playwright/test": "1.64.1"
+  }
+}

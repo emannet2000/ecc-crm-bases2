@@ -6,7 +6,7 @@ export interface Entity {
  email?: string; phone?: string; nationalId?: string; passport?: string; birthDate?: string; role?: string; active?: boolean;
  promotedClientId?:string;sourceDependentId?:string;ownerId?:string;handoverStatus?:string;handoverRequestedBy?:string;handoverAcceptedBy?:string;transferRequestedBy?:string;clientId?: string; caseId?: string; service?: string; handlerId?: string; checklist?: Item[]; followUps?: FollowUp[];
  nextDate?: string; reason?: string; reference?: string; lodgedOn?: string; decidedOn?: string; details?: string;
- templateType?: string; items?:Item[]; body?:string; contentHash?:string; templateVersion?:number; signerName?:string; signedName?:string; signedAt?:string; sourceDocument?:string;
+ templateType?: string; items?:Item[]; body?:string; contentHash?:string; templateVersion?:number; signerName?:string; signedName?:string; signedAt?:string; expiresAt?:string; sourceDocument?:string;
  currency?:string; totalMinor?:number; paidMinor?:number; amountMinor?:number; dueDate?:string; notes?:string; invoiceId?:string; paidOn?:string; method?:string;
  leadId?:string; pathway?:string; payload?:Record<string,unknown>; recordId?:string; recipientId?:string;
  pathwayDetails?:Record<string,string>; profile?:Record<string,unknown>; relationship?:string; citizenship?:string; passportExpires?:string;
